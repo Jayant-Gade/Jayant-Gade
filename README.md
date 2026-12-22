@@ -85,11 +85,11 @@ My work spans computer vision & sensor-based gesture recognition, context-aware 
 ## Github Stats
 <table><tr><td valign="top" width="53%">
 
-<img src="https://github-readme-stats.shion.dev/api?username=Jayant-Gade&theme=vision-friendly-dark&hide_border=false&include_all_commits=false&count_private=false" align="left" style="width: 100%" />
+<img src="https://github-stats-extended.vercel.app/api?username=Jayant-Gade&theme=vision-friendly-dark&hide_border=false&include_all_commits=false&count_private=false" align="left" style="width: 100%" />
 
 </td><td valign="top" width="50%">
 
-<img src="https://github-readme-stats.shion.dev/api/top-langs/?username=Jayant-Gade&theme=vision-friendly-dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact" align="left" style="width: 90%" />
+<img src="https://github-stats-extended.vercel.app/api/top-langs/?username=Jayant-Gade&theme=vision-friendly-dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact" align="left" style="width: 90%" />
 
 </td></tr></table>
 
